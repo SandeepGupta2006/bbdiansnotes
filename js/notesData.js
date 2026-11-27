@@ -943,7 +943,7 @@ const notesData = [
             file: "DM Module 2 Ch 4.pdf",
           },
           {
-            name: "Hasse Diagram",
+            name: "Hasse Diagram Lattices",
             file: "DM Module 2 Ch 5.pdf",
           },
         ],
