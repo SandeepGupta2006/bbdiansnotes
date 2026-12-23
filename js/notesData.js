@@ -765,6 +765,11 @@ const notesData = [
     ],
     pyqs: [
       {
+        year: "2026-27",
+        term: "Odd",
+        file: "Artificial Intelligence in Mechanical Engineering Systems 2026-27 Odd Semester.pdf",
+      },
+      {
         year: "2025-26",
         term: "Odd",
         file: "Artificial Intelligence in Mechanical Engineering Systems 2025-26 Odd Semester.pdf",
@@ -860,6 +865,11 @@ const notesData = [
       },
     ],
     pyqs: [
+      {
+        year: "2026-27",
+        term: "Odd",
+        file: "Complex Analysis and Integral Transforms 2026-27 Odd Semester.pdf",
+      },
       {
         year: "2025-26",
         term: "Odd",
@@ -963,6 +973,11 @@ const notesData = [
     ],
     pyqs: [
       {
+        year: "2026-27",
+        term: "Odd",
+        file: "Discrete Mathematics 2026-27 Odd Semester.pdf",
+      },
+      {
         year: "2024-25",
         term: "Odd",
         file: "Discrete Mathematics 2024-25 Odd Semester.pdf",
@@ -1043,6 +1058,11 @@ const notesData = [
     ],
     pyqs: [
       {
+        year: "2026-27",
+        term: "Odd",
+        file: "Data Structure Using C 2026-27 Odd Semester.pdf",
+      },
+      {
         year: "2024-25",
         term: "Odd",
         file: "Data Structure Using C 2024-25 Odd Semester.pdf",
@@ -1080,6 +1100,11 @@ const notesData = [
       },
     ],
     pyqs: [
+      {
+        year: "2026-27",
+        term: "Odd",
+        file: "Digital Logic Design 2026-27 Odd Semester.pdf",
+      },
       {
         year: "2025-26",
         term: "Odd",
@@ -1141,6 +1166,11 @@ const notesData = [
       },
     ],
     pyqs: [
+      {
+        year: "2026-27",
+        term: "Odd",
+        file: "Industrial Sociology 2026-27 Odd Semester.pdf",
+      },
       {
         year: "2026",
         term: "Even",
